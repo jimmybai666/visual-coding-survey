@@ -62,7 +62,7 @@ These are repository navigation groups; assignments are editorial and may overla
 ### Programs and representations
 
 - `2017` **pix2code: Generating Code from a Graphical User Interface Screenshot** [[paper](https://arxiv.org/abs/1705.07962)] · [7]
-- `2016` **Vega-Lite: A Grammar of Interactive Graphics** [[paper](http://dx.doi.org/10.1109/TVCG.2016.2599030)] · [60]
+- `2017` **Vega-Lite: A Grammar of Interactive Graphics** [[paper](http://dx.doi.org/10.1109/TVCG.2016.2599030)] · [60]
 - `2020` **ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis** [[paper](https://arxiv.org/abs/2009.08026)] · [32]
 - `2021` **DeepCAD: A Deep Generative Network for Computer-Aided Design Models** [[paper](https://arxiv.org/abs/2105.09492)] · [75]
 
@@ -224,7 +224,7 @@ These are repository navigation groups; assignments are editorial and may overla
 - `2025` **METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling** [[paper](https://arxiv.org/abs/2502.17651)] · [36]
 - `2026` **VisCoder2: Building Multi-Language Visualization Coding Agents** [[paper](https://arxiv.org/abs/2510.23642)] · [51]
 - `2026` **VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?** [[paper](https://arxiv.org/abs/2608.10408)] · [55]
-- `2016` **Vega-Lite: A Grammar of Interactive Graphics** [[paper](http://dx.doi.org/10.1109/TVCG.2016.2599030)] · [60]
+- `2017` **Vega-Lite: A Grammar of Interactive Graphics** [[paper](http://dx.doi.org/10.1109/TVCG.2016.2599030)] · [60]
 - `2026` **MMReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction** [[paper](https://arxiv.org/abs/2604.01600)] · [67]
 - `2025` **Improved Iterative Refinement for Chart-to-Code Generation via Structured Instruction** [[paper](https://arxiv.org/abs/2506.14837)] · [79]
 - `2026` **VisInteract: Towards Dynamic Interactive Text-to-Visualization under Imperfect Queries** [[paper](https://arxiv.org/abs/2609.15182)] · [81]
