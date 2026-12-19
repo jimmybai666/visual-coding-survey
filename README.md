@@ -76,7 +76,7 @@ These are repository navigation groups; assignments are editorial and may overla
 
 - `2025` **WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation** [[paper](https://arxiv.org/abs/2511.06251)] · [80]
 - `2026` **Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation** [[paper](https://arxiv.org/abs/2606.28593)] · [28]
-- `2026` **GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine? arXiv preprint arXiv:2606.17861, 2026.** [[paper](https://arxiv.org/abs/2606.17861)] · [47]
+- `2026` **GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?** [[paper](https://arxiv.org/abs/2606.17861)] · [47]
 
 ## Evolution
 
@@ -206,7 +206,7 @@ These are repository navigation groups; assignments are editorial and may overla
 - `2026` **FailureMem: A Failure-Aware Multimodal Framework for Autonomous Software Repair** [[paper](https://arxiv.org/abs/2603.17826)] · [48]
 - `2025` **Design2Code: Benchmarking Multimodal Code Generation for Automated Front-End Engineering** [[paper](https://arxiv.org/abs/2403.03163)] · [63]
 - `2026` **SVRepair: Structured Visual Reasoning for Automated Program Repair** [[paper](https://arxiv.org/abs/2602.06090)] · [71]
-- `2026` **InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation? arXiv preprint arXiv:2604.27419, 2026.** [[paper](https://arxiv.org/abs/2604.27419)] · [72]
+- `2026` **InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?** [[paper](https://arxiv.org/abs/2604.27419)] · [72]
 - `2026` **FronTalk: Benchmarking Front-End Development as Conversational Code Generation with Multi-Modal Feedback** [[paper](https://arxiv.org/abs/2601.04203)] · [76]
 - `2026` **VisualRepair: Dynamic Tool Calling and Region Focusing for Visual Software Issue Repair** [[paper](https://arxiv.org/abs/2607.14075)] · [78]
 - `2025` **WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation** [[paper](https://arxiv.org/abs/2511.06251)] · [80]
@@ -223,7 +223,7 @@ These are repository navigation groups; assignments are editorial and may overla
 - `2026` **ChartEditBench: Evaluating Grounded Multi-Turn Chart Editing in Multimodal Language Models** [[paper](https://arxiv.org/abs/2602.15758)] · [34]
 - `2025` **METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling** [[paper](https://arxiv.org/abs/2502.17651)] · [36]
 - `2026` **VisCoder2: Building Multi-Language Visualization Coding Agents** [[paper](https://arxiv.org/abs/2510.23642)] · [51]
-- `2026` **VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? arXiv preprint arXiv:2608.10408, 2026.** [[paper](https://arxiv.org/abs/2608.10408)] · [55]
+- `2026` **VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?** [[paper](https://arxiv.org/abs/2608.10408)] · [55]
 - `2016` **Vega-Lite: A Grammar of Interactive Graphics** [[paper](http://dx.doi.org/10.1109/TVCG.2016.2599030)] · [60]
 - `2026` **MMReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction** [[paper](https://arxiv.org/abs/2604.01600)] · [67]
 - `2025` **Improved Iterative Refinement for Chart-to-Code Generation via Structured Instruction** [[paper](https://arxiv.org/abs/2506.14837)] · [79]
@@ -281,7 +281,7 @@ These are repository navigation groups; assignments are editorial and may overla
 - `2026` **ManimAgent: Self-Evolving Multimodal Agents for Visual Education** [[paper](https://arxiv.org/abs/2606.30296)] · [30]
 - `2026` **OpenGame: Open Agentic Coding for Games** [[paper](https://arxiv.org/abs/2604.18394)] · [31]
 - `2026` **See Before You Code: Learning Visual Priors for Spatially Aware Educational Animation Generation** [[paper](https://arxiv.org/abs/2605.15585)] · [39]
-- `2026` **GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine? arXiv preprint arXiv:2606.17861, 2026.** [[paper](https://arxiv.org/abs/2606.17861)] · [47]
+- `2026` **GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?** [[paper](https://arxiv.org/abs/2606.17861)] · [47]
 - `2026` **Training and Agentic Inference Strategies for LLM-based Manim Animation Generation** [[paper](https://arxiv.org/abs/2604.18364)] · [64]
 
 ### Documents and design

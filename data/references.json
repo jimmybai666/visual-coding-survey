@@ -5,7 +5,7 @@
     "url": "https://arxiv.org/abs/2502.18525",
     "provenance": "PDF bibliography, pp. 55–60",
     "verification": "transcribed from supplied PDF; not independently verified",
-    "title": "Programming with Pixels: Can Computer-Use Agents do Software Engineering? arXiv preprint arXiv:2502.18525, 2025.",
+    "title": "Programming with Pixels: Can Computer-Use Agents do Software Engineering?",
     "year": "2025",
     "domains": [
       "Cross-domain foundations and context"
@@ -557,7 +557,7 @@
     "url": "https://arxiv.org/abs/2606.17861",
     "provenance": "PDF bibliography, pp. 55–60",
     "verification": "transcribed from supplied PDF; not independently verified",
-    "title": "GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine? arXiv preprint arXiv:2606.17861, 2026.",
+    "title": "GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?",
     "year": "2026",
     "domains": [
       "Animation and games"
@@ -653,7 +653,7 @@
     "url": "https://arxiv.org/abs/2608.10408",
     "provenance": "PDF bibliography, pp. 55–60",
     "verification": "transcribed from supplied PDF; not independently verified",
-    "title": "VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? arXiv preprint arXiv:2608.10408, 2026.",
+    "title": "VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?",
     "year": "2026",
     "domains": [
       "Scientific visualization"
@@ -857,7 +857,7 @@
     "url": "https://arxiv.org/abs/2604.27419",
     "provenance": "PDF bibliography, pp. 55–60",
     "verification": "transcribed from supplied PDF; not independently verified",
-    "title": "InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation? arXiv preprint arXiv:2604.27419, 2026.",
+    "title": "InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?",
     "year": "2026",
     "domains": [
       "Web interfaces"
