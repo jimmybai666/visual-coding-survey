@@ -4,7 +4,7 @@
 ### A Survey of Visual Coding
 **Generating, Editing, and Verifying Visual Artifacts with Code**
 
-[Project website](https://micky-li-hd.github.io/visual-coding-survey/) · [Read the survey](paper/visual-coding-survey.pdf) · [中文介绍](README.zh-CN.md) · [Paper index](docs/papers.md) · [Benchmarks](docs/benchmarks.md) · [Research agenda](docs/research-agenda.md)
+[Read the survey](paper/visual-coding-survey.pdf) · [中文介绍](README.zh-CN.md) · [Paper index](docs/papers.md) · [Benchmarks](docs/benchmarks.md) · [Research agenda](docs/research-agenda.md)
 
 </div>
 
@@ -340,4 +340,4 @@ The chapter-aligned reading-list structure and companion project-page format wer
 
 ## Website development
 
-Serve the repository with `python3 -m http.server 8000` and open `http://localhost:8000`. The project website is buildless HTML/CSS/JavaScript and reads the JSON bibliography directly. GitHub Pages serves `main` from the repository root. Update `data/references.json` and `data/navigation.json` together when changing the catalog.
+Serve the repository with `python3 -m http.server 8000` and open `http://localhost:8000`. The project website is buildless HTML/CSS/JavaScript and reads the JSON bibliography directly. GitHub Pages hosting is disabled. Update `data/references.json` and `data/navigation.json` together when changing the catalog.
