@@ -21,8 +21,8 @@
   <a href="#evolution-from-program-induction-to-visual-coding-agents">Evolution</a> •
   <a href="#harness-executable-environments-and-visual-feedback">Harness</a> •
   <a href="#optimization-learning-visual-programs-and-editing-policies">Optimization</a> •
-  <a href="#application-visual-coding-across-artifact-domains">Applications</a> •
-  <a href="#frontier-generalization-reliability-efficiency-and-human-control">Frontiers</a>
+  <a href="#application-visual-coding-across-artifact-domains">Application</a> •
+  <a href="#frontier-generalization-reliability-efficiency-and-human-control">Frontier</a>
 </p>
 
 <sub>Continuously updated · Community contributions are welcome</sub>
@@ -57,7 +57,7 @@ If you find this repository useful, please cite:
 <div align="center">
 <img src="assets/webdev_frontier.png" width="90%" alt="Web-development coding frontier"/>
 <br>
-<em><b>Figure 1.</b> Web-development coding frontier: the top 13 configurations of <a href="https://arena.ai/leaderboard/code/webdev">Code Arena WebDev Overall</a> (15 Dec 2026) form a ridge whose vertical elevation maps Elo (1700–1950). Model markers are simplified graphics.</em>
+<em>Web-development coding frontier: ranks 13–2 span 1737–1818 Elo along the ridge, while GPT-6.3 Astra opens a +131 Elo summit lead (1949 ± 21); vertical elevation maps Elo (1700–1950) (<a href="https://arena.ai/leaderboard/code/webdev">Code Arena WebDev Overall</a>, 15 Dec 2026).</em>
 </div>
 
 ---
@@ -78,7 +78,7 @@ Over the past decade, visual coding has expanded rapidly along several fronts at
 <div align="center">
 <img src="assets/overview.png" width="95%" alt="Visual coding as a coupled policy-representation-runtime system"/>
 <br>
-<em><b>Figure 2.</b> Visual coding as a coupled <b>policy</b>–<b>representation</b>–<b>runtime</b> system. Task feedback supports refining the current artifact, while retrieved examples and curated experience support later tasks.</em>
+<em><b>Figure 1.</b> Visual coding as a coupled <b>policy</b>–<b>representation</b>–<b>runtime</b> system. Task feedback supports refining the current artifact, while retrieved examples and curated experience support later tasks.</em>
 </div>
 
 ---
@@ -132,7 +132,7 @@ Over the past decade, visual coding has expanded rapidly along several fronts at
 
 <br>
 
-We formalize a **visual program** as an explicit construction whose execution materially produces the target artifact, $s=E(p,a;e)$, and organize visual authoring into **three complementary capabilities** by the obligation each places on the resulting artifact:
+We formalize a **visual program** as an explicit construction whose execution materially produces the target artifact, $s=\mathcal{E}(p,a;e)$, and organize visual authoring into **three complementary capabilities** by the obligation each places on the resulting artifact:
 
 | Capability | Task | Requirement |
 |:---:|:---|:---|
@@ -178,7 +178,7 @@ Visual coding is further separated from three neighboring activities — **direc
 
 - **`2024`** SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code. [[paper](https://arxiv.org/abs/2403.01248)]
 - **`2024`** BlenderAlchemy: Editing 3D Graphics with Vision-Language Models. [[paper](https://arxiv.org/abs/2404.17672)]
-- **`2024`** MatPlotAgent: Method and Evaluation for LLMBased Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
+- **`2024`** MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
 - **`2025`** CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers. [[paper](https://arxiv.org/abs/2412.13810)]
 - **`2025`** WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation. [[paper](https://arxiv.org/abs/2511.06251)]
 - **`2026`** SLIDEFORGE: An LLM Agent for Controllable Editing of Slides as Structured Artifacts. [[paper](https://arxiv.org/abs/2609.03109)]
@@ -197,7 +197,7 @@ Visual coding is further separated from three neighboring activities — **direc
 
 **Direct Construction and Serial Feedback**
 - **`2017`** pix2code: Generating Code from a Graphical User Interface Screenshot. [[paper](https://arxiv.org/abs/1705.07962)]
-- **`2024`** MatPlotAgent: Method and Evaluation for LLMBased Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
+- **`2024`** MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
 - **`2025`** StarVector: Generating Scalable Vector Graphics Code from Images and Text. [[paper](https://arxiv.org/abs/2312.11556)]
 - **`2026`** Rendering-in-the-Loop: An Execution-Driven Agent for Interactive Web Development. [[paper](https://arxiv.org/abs/2609.02088)]
 - **`2026`** Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning. [[paper](https://arxiv.org/abs/2601.11109)]
@@ -232,7 +232,7 @@ Visual coding is further separated from three neighboring activities — **direc
 
 **Observation Interfaces Determine What Can Be Diagnosed**
 - **`2023`** LIDA: A Tool for Automatic Generation of Grammar-Agnostic Visualizations and Infographics using Large Language Models. [[paper](https://arxiv.org/abs/2303.02927)]
-- **`2024`** MatPlotAgent: Method and Evaluation for LLMBased Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
+- **`2024`** MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
 - **`2025`** WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation. [[paper](https://arxiv.org/abs/2511.06251)]
 - **`2026`** Rendering-in-the-Loop: An Execution-Driven Agent for Interactive Web Development. [[paper](https://arxiv.org/abs/2609.02088)]
 
@@ -284,7 +284,7 @@ Visual coding is further separated from three neighboring activities — **direc
 
 **Define What Evidence Is Intended to Verify**
 - **`2025`** Design2Code: Benchmarking Multimodal Code Generation for Automated Front-End Engineering. [[paper](https://arxiv.org/abs/2403.03163)]
-- **`2025`** ChartMimic: Evaluating LMM’s CrossModal Reasoning Capability via Chart-to-Code Generation. [[paper](https://arxiv.org/abs/2406.09961)]
+- **`2025`** ChartMimic: Evaluating LMM's Cross-Modal Reasoning Capability via Chart-to-Code Generation. [[paper](https://arxiv.org/abs/2406.09961)]
 - **`2025`** ArtifactsBench: Bridging the Visual-Interactive Gap in LLM Code Generation Evaluation. [[paper](https://arxiv.org/abs/2507.04952)]
 - **`2026`** Rendering-in-the-Loop: An Execution-Driven Agent for Interactive Web Development. [[paper](https://arxiv.org/abs/2609.02088)]
 - **`2026`** Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation. [[paper](https://arxiv.org/abs/2606.28593)]
@@ -325,55 +325,62 @@ Visual coding is further separated from three neighboring activities — **direc
 - **`2021`** DeepCAD: A Deep Generative Network for Computer-Aided Design Models. [[paper](https://arxiv.org/abs/2105.09492)]
 - **`2024`** DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ. [[paper](https://arxiv.org/abs/2405.15306)]
 - **`2025`** StarVector: Generating Scalable Vector Graphics Code from Images and Text. [[paper](https://arxiv.org/abs/2312.11556)]
-- **`2026`** SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization. [[paper](https://arxiv.org/abs/2606.05525)]
 - **`2026`** Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models. [[paper](https://arxiv.org/abs/2606.02580)]
-- **`2026`** See Before You Code: Learning Visual Priors for Spatially Aware Educational Animation Generation. [[paper](https://arxiv.org/abs/2605.15585)]
 - **`2026`** aDSL: Agentic 3D Creation via Joint Agent-Program Design. [[paper](https://arxiv.org/abs/2608.17975)]
 
 ### Data and Executable Environment Synthesis
 
 - **`2017`** pix2code: Generating Code from a Graphical User Interface Screenshot. [[paper](https://arxiv.org/abs/1705.07962)]
-- **`2024`** Generating CAD Code with Vision-Language Models for 3D Designs. [[paper](https://arxiv.org/abs/2410.05340)]
+- **`2023`** Infinite Photorealistic Worlds using Procedural Generation. [[paper](https://arxiv.org/abs/2306.09310)]
 - **`2024`** DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ. [[paper](https://arxiv.org/abs/2405.15306)]
+- **`2025`** Learning Only with Images: Visual Reinforcement Learning with Reasoning, Rendering, and Visual Feedback. [[paper](https://arxiv.org/abs/2507.20766)]
 - **`2025`** VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models. [[paper](https://arxiv.org/abs/2508.09945)]
 - **`2025`** StarVector: Generating Scalable Vector Graphics Code from Images and Text. [[paper](https://arxiv.org/abs/2312.11556)]
 - **`2025`** WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation. [[paper](https://arxiv.org/abs/2511.06251)]
-- **`2026`** SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization. [[paper](https://arxiv.org/abs/2606.05525)]
-- **`2026`** CADSmith: Multi-Agent CAD Generation with Programmatic Geometric Validation. [[paper](https://arxiv.org/abs/2603.26512)]
-- **`2026`** ChartEditBench: Evaluating Grounded Multi-Turn Chart Editing in Multimodal Language Models. [[paper](https://arxiv.org/abs/2602.15758)]
-- **`2026`** DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation. [[paper](https://arxiv.org/abs/2602.17690)]
 - **`2026`** VisCoder2: Building Multi-Language Visualization Coding Agents. [[paper](https://arxiv.org/abs/2510.23642)]
+- **`2026`** MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
 - **`2026`** IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views. [[paper](https://arxiv.org/abs/2608.24020)]
 
 ### Pretraining, Multimodal Alignment, and Mixtures
 
-- **`2024`** Generating CAD Code with Vision-Language Models for 3D Designs. [[paper](https://arxiv.org/abs/2410.05340)]
+- **`2020`** ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis. [[paper](https://arxiv.org/abs/2009.08026)]
+- **`2021`** DeepCAD: A Deep Generative Network for Computer-Aided Design Models. [[paper](https://arxiv.org/abs/2105.09492)]
 - **`2024`** DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ. [[paper](https://arxiv.org/abs/2405.15306)]
 - **`2025`** VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models. [[paper](https://arxiv.org/abs/2508.09945)]
-- **`2026`** Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models. [[paper](https://arxiv.org/abs/2606.02580)]
+- **`2025`** StarVector: Generating Scalable Vector Graphics Code from Images and Text. [[paper](https://arxiv.org/abs/2312.11556)]
+- **`2026`** VisCoder2: Building Multi-Language Visualization Coding Agents. [[paper](https://arxiv.org/abs/2510.23642)]
 
 ### Supervised Instruction, Editing, and Correction Training
 
-- **`2024`** Generating CAD Code with Vision-Language Models for 3D Designs. [[paper](https://arxiv.org/abs/2410.05340)]
 - **`2025`** WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation. [[paper](https://arxiv.org/abs/2511.06251)]
+- **`2026`** See Before You Code: Learning Visual Priors for Spatially Aware Educational Animation Generation. [[paper](https://arxiv.org/abs/2605.15585)]
+- **`2026`** DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation. [[paper](https://arxiv.org/abs/2602.17690)]
+- **`2026`** MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
+- **`2026`** IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views. [[paper](https://arxiv.org/abs/2608.24020)]
 
 ### Preference, Reward, and Reinforcement Learning
 
-- **`2025`** VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models. [[paper](https://arxiv.org/abs/2508.09945)]
-- **`2026`** MMReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
+- **`2024`** BlenderAlchemy: Editing 3D Graphics with Vision-Language Models. [[paper](https://arxiv.org/abs/2404.17672)]
+- **`2025`** Learning Only with Images: Visual Reinforcement Learning with Reasoning, Rendering, and Visual Feedback. [[paper](https://arxiv.org/abs/2507.20766)]
+- **`2025`** UI2Code<sup>N</sup>: UI-to-Code Generation as Interactive Visual Optimization. [[paper](https://arxiv.org/abs/2511.08195)]
+- **`2026`** Training and Agentic Inference Strategies for LLM-based Manim Animation Generation. [[paper](https://arxiv.org/abs/2604.18364)]
+- **`2026`** MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
+- **`2026`** IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework. [[paper](https://arxiv.org/abs/2603.09312)]
 - **`2026`** IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views. [[paper](https://arxiv.org/abs/2608.24020)]
 
 ### Distillation and Reusable Abstractions
 
 - **`2020`** DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning. [[paper](https://arxiv.org/abs/2006.08381)]
 - **`2024`** SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code. [[paper](https://arxiv.org/abs/2403.01248)]
+- **`2025`** WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation. [[paper](https://arxiv.org/abs/2511.06251)]
+- **`2026`** DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation. [[paper](https://arxiv.org/abs/2602.17690)]
+- **`2026`** MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
 - **`2026`** aDSL: Agentic 3D Creation via Joint Agent-Program Design. [[paper](https://arxiv.org/abs/2608.17975)]
 
 ### Experience and Continual Adaptation
 
 - **`2020`** DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning. [[paper](https://arxiv.org/abs/2006.08381)]
 - **`2024`** SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code. [[paper](https://arxiv.org/abs/2403.01248)]
-- **`2026`** SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization. [[paper](https://arxiv.org/abs/2606.05525)]
 - **`2026`** ManimAgent: Self-Evolving Multimodal Agents for Visual Education. [[paper](https://arxiv.org/abs/2606.30296)]
 
 ---
@@ -397,8 +404,10 @@ Visual coding is further separated from three neighboring activities — **direc
 **Making Interaction Observable**
 - **`2025`** WebGen-Agent: Enhancing Interactive Website Generation with Multi-Level Feedback and Step-Level Reinforcement Learning. [[paper](https://arxiv.org/abs/2509.22644)]
 - **`2025`** WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation. [[paper](https://arxiv.org/abs/2511.06251)]
-- **`2025`** UI2CodeN: UI-to-Code Generation as Interactive Visual Optimization. [[paper](https://arxiv.org/abs/2511.08195)]
+- **`2025`** UI2Code<sup>N</sup>: UI-to-Code Generation as Interactive Visual Optimization. [[paper](https://arxiv.org/abs/2511.08195)]
 - **`2026`** Rendering-in-the-Loop: An Execution-Driven Agent for Interactive Web Development. [[paper](https://arxiv.org/abs/2609.02088)]
+- **`2026`** InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?. [[paper](https://arxiv.org/abs/2604.27419)]
+- **`2026`** FronTalk: Benchmarking Front-End Development as Conversational Code Generation with Multi-Modal Feedback. [[paper](https://arxiv.org/abs/2601.04203)]
 
 **Repairing Deployed Visual Behavior**
 - **`2024`** DesignRepair: Dual-Stream Design Guideline-Aware Frontend Repair with Large Language Models. [[paper](https://arxiv.org/abs/2411.01606)]
@@ -412,18 +421,18 @@ Visual coding is further separated from three neighboring activities — **direc
 **Constructing a Visualization from a Question**
 - **`2017`** Vega-Lite: A Grammar of Interactive Graphics. [[paper](http://dx.doi.org/10.1109/TVCG.2016.2599030)]
 - **`2023`** LIDA: A Tool for Automatic Generation of Grammar-Agnostic Visualizations and Infographics using Large Language Models. [[paper](https://arxiv.org/abs/2303.02927)]
-- **`2024`** MatPlotAgent: Method and Evaluation for LLMBased Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
+- **`2024`** MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization. [[paper](https://arxiv.org/abs/2402.11453)]
 - **`2025`** PlotGen: Multi-Agent LLM-based Scientific Data Visualization via Multimodal Feedback. [[paper](https://arxiv.org/abs/2502.00988)]
 - **`2025`** METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling. [[paper](https://arxiv.org/abs/2502.17651)]
 - **`2026`** VisCoder2: Building Multi-Language Visualization Coding Agents. [[paper](https://arxiv.org/abs/2510.23642)]
 
 **Reconstruction, Repair, and Conversational Refinement**
 - **`2025`** Improved Iterative Refinement for Chart-to-Code Generation via Structured Instruction. [[paper](https://arxiv.org/abs/2506.14837)]
-- **`2025`** ChartMimic: Evaluating LMM’s CrossModal Reasoning Capability via Chart-to-Code Generation. [[paper](https://arxiv.org/abs/2406.09961)]
+- **`2025`** ChartMimic: Evaluating LMM's Cross-Modal Reasoning Capability via Chart-to-Code Generation. [[paper](https://arxiv.org/abs/2406.09961)]
 - **`2026`** ViCo: Visual-oriented Coding with Self-Reflection for Chart Replication. [[paper](https://arxiv.org/abs/2609.16014)]
 - **`2026`** ChartEditBench: Evaluating Grounded Multi-Turn Chart Editing in Multimodal Language Models. [[paper](https://arxiv.org/abs/2602.15758)]
 - **`2026`** VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?. [[paper](https://arxiv.org/abs/2608.10408)]
-- **`2026`** MMReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
+- **`2026`** MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
 - **`2026`** VisInteract: Towards Dynamic Interactive Text-to-Visualization under Imperfect Queries. [[paper](https://arxiv.org/abs/2609.15182)]
 - **`2026`** RealChart2Code: Advancing Chart-to-Code Generation with Real Data and Multi-Task Evaluation. [[paper](https://arxiv.org/abs/2603.25804)]
 
@@ -438,6 +447,7 @@ Visual coding is further separated from three neighboring activities — **direc
 - **`2025`** VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation. [[paper](https://arxiv.org/abs/2511.02778)]
 - **`2025`** StarVector: Generating Scalable Vector Graphics Code from Images and Text. [[paper](https://arxiv.org/abs/2312.11556)]
 - **`2026`** RefineSVG: Visual Feedback-Driven Reinforcement Learning for Image-to-SVG Generation. [[paper](https://arxiv.org/abs/2607.27699)]
+- **`2026`** IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework. [[paper](https://arxiv.org/abs/2603.09312)]
 
 **From Spatial Layout to Relational Meaning**
 - **`2024`** DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ. [[paper](https://arxiv.org/abs/2405.15306)]
@@ -459,7 +469,7 @@ Visual coding is further separated from three neighboring activities — **direc
 - **`2026`** CADReasoner: Iterative Program Editing for CAD Reverse Engineering. [[paper](https://arxiv.org/abs/2603.29847)]
 - **`2026`** Text-to-CAD Evaluation with CADTests. [[paper](https://arxiv.org/abs/2605.07807)]
 - **`2026`** IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views. [[paper](https://arxiv.org/abs/2608.24020)]
-- **`2026`** Large Language Models for ComputerAided Design: A Survey. [[paper](https://arxiv.org/abs/2505.08137)]
+- **`2026`** Large Language Models for Computer-Aided Design: A Survey. [[paper](https://arxiv.org/abs/2505.08137)]
 
 **Parts, Assemblies, and Physical Requirements**
 - **`2020`** ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis. [[paper](https://arxiv.org/abs/2009.08026)]
@@ -477,7 +487,7 @@ Visual coding is further separated from three neighboring activities — **direc
 - **`2025`** LL3M: Large Language 3D Modelers. [[paper](https://arxiv.org/abs/2508.08228)]
 - **`2026`** 3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code. [[paper](https://arxiv.org/abs/2606.01057)]
 - **`2026`** Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models. [[paper](https://arxiv.org/abs/2606.02580)]
-- **`2026`** SceneAssistant: A Visual Feedback Agent for OpenVocabulary 3D Scene Generation. [[paper](https://arxiv.org/abs/2603.12238)]
+- **`2026`** SceneAssistant: A Visual Feedback Agent for Open-Vocabulary 3D Scene Generation. [[paper](https://arxiv.org/abs/2603.12238)]
 - **`2026`** Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning. [[paper](https://arxiv.org/abs/2608.27549)]
 - **`2026`** aDSL: Agentic 3D Creation via Joint Agent-Program Design. [[paper](https://arxiv.org/abs/2608.17975)]
 - **`2026`** Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning. [[paper](https://arxiv.org/abs/2601.11109)]
@@ -518,7 +528,7 @@ Visual coding is further separated from three neighboring activities — **direc
 - **`2025`** BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing. [[paper](https://arxiv.org/abs/2504.01786)]
 - **`2025`** PPTArena: A Benchmark for PowerPoint Editing. [[paper](https://arxiv.org/abs/2512.03042)]
 - **`2025`** Design2Code: Benchmarking Multimodal Code Generation for Automated Front-End Engineering. [[paper](https://arxiv.org/abs/2403.03163)]
-- **`2025`** ChartMimic: Evaluating LMM’s CrossModal Reasoning Capability via Chart-to-Code Generation. [[paper](https://arxiv.org/abs/2406.09961)]
+- **`2025`** ChartMimic: Evaluating LMM's Cross-Modal Reasoning Capability via Chart-to-Code Generation. [[paper](https://arxiv.org/abs/2406.09961)]
 - **`2025`** ArtifactsBench: Bridging the Visual-Interactive Gap in LLM Code Generation Evaluation. [[paper](https://arxiv.org/abs/2507.04952)]
 - **`2026`** SciVisAgentBench: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents. [[paper](https://arxiv.org/abs/2603.29139)]
 - **`2026`** DrawAI: Agentic Benchmark and Workflow for Making Raster Images Editable. [[paper](https://arxiv.org/abs/2608.00548)]
@@ -555,7 +565,7 @@ Four axes organize **nine research directions**. Progress along one component ca
 | **IV. Human Control** | Human-editable controls | Source availability does not establish usable authoring |
 | | Intent negotiation | Ambiguous instructions admit incompatible valid outputs |
 
-Representative references for the frontiers:
+Representative references for the frontier:
 - **`2020`** DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning. [[paper](https://arxiv.org/abs/2006.08381)]
 - **`2020`** ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis. [[paper](https://arxiv.org/abs/2009.08026)]
 - **`2021`** DeepCAD: A Deep Generative Network for Computer-Aided Design Models. [[paper](https://arxiv.org/abs/2105.09492)]
@@ -574,7 +584,7 @@ Representative references for the frontiers:
 - **`2026`** Text-to-CAD Evaluation with CADTests. [[paper](https://arxiv.org/abs/2605.07807)]
 - **`2026`** VisCoder2: Building Multi-Language Visualization Coding Agents. [[paper](https://arxiv.org/abs/2510.23642)]
 - **`2026`** Imperfect Visual Verification for Code Edition : A Case Study on TikZ. [[paper](https://arxiv.org/abs/2606.15693)]
-- **`2026`** MMReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
+- **`2026`** MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction. [[paper](https://arxiv.org/abs/2604.01600)]
 - **`2026`** aDSL: Agentic 3D Creation via Joint Agent-Program Design. [[paper](https://arxiv.org/abs/2608.17975)]
 - **`2026`** IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views. [[paper](https://arxiv.org/abs/2608.24020)]
 - **`2026`** VisInteract: Towards Dynamic Interactive Text-to-Visualization under Imperfect Queries. [[paper](https://arxiv.org/abs/2609.15182)]
